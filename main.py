@@ -4,7 +4,7 @@ from dotenv import load_dotenv
 from openai import OpenAI
 #config env
 load_dotenv()
-#openai sdk
+#openai sdk   
 client = OpenAI(api_key=os.getenv("OPENAI_KEY"))
 app = FastAPI()
 @app.post("/")
